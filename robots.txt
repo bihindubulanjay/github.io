@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://bihindubulanjay.github.io/sitemap.xml
