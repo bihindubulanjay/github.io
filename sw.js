@@ -1,7 +1,8 @@
-const CACHE_NAME = 'portfolio-v42';
+const CACHE_NAME = 'portfolio-v44';
 const ASSETS = [
     './',
     './index.html',
+    './frame-guard.js',
     './style.min.css',
     './app.min.js',
     './firebase.min.js',

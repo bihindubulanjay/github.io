@@ -1,0 +1,1 @@
+!function(){if(window.top!==window.self){try{document.documentElement.innerHTML=""}catch(n){}try{window.stop()}catch(n){}throw new Error("Framing is not allowed")}}();

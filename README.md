@@ -38,4 +38,4 @@
 
 ## 🔒 Copyright
 
-&copy; 2026 **Bihindu Bulan Jayathilaka**. All rights reserved.
+&copy; 2027 **Bihindu Bulan Jayathilaka**. All rights reserved.
