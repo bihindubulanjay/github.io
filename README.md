@@ -17,7 +17,6 @@
 
 <p align="center">
   <a href="https://bihindubulanjay.github.io/"><strong>🌐 Launch WebOS Desktop &rarr;</strong></a> &bull;
-  <a href="https://bihindubulanjay.github.io/admin.html"><strong>🛡️ Owner Portal &rarr;</strong></a> &bull;
   <a href="mailto:bihindubulan@gmail.com"><strong>✉️ Contact Bihindu &rarr;</strong></a>
 </p>
 
